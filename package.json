@@ -1,0 +1,39 @@
+{
+  "name": "@davicruzof/r2-storage",
+  "version": "1.0.0",
+  "description": "Cloudflare R2 (API S3-compatível) – upload de imagens e arquivos",
+  "author": "",
+  "license": "MIT",
+  "keywords": [
+    "nestjs",
+    "r2",
+    "cloudflare",
+    "s3",
+    "storage",
+    "upload"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.lib.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.0.0"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^10.0.0 || ^11.0.0",
+    "@nestjs/core": "^10.0.0 || ^11.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
